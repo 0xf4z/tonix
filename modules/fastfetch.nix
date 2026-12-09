@@ -4,7 +4,7 @@
     enable = true;
     settings = {
       logo = {
-        source = "nixos_small";
+        source = "nixos";
         padding = {
           top = 1;
         };
@@ -34,15 +34,22 @@
         }
         {
           type = "packages";
-          format = "{} (pacman)";
           key = "pkgs  ";
           keyColor = "#89b4fa";
+	  format = "nix-system: {nix-system} nix-user: {nix-user}";
         }
         {
           type = "uptime";
           format = "{2}h {3}m";
           key = "uptime";
           keyColor = "#89b4fa";
+        }
+	{
+ 	  type = "disk";
+          key = "os age";
+          keyColor = "#89b4fa";
+	  folders = "/";
+	  format = "({days} Days)";
         }
         {
           type = "memory";

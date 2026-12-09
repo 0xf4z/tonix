@@ -4,5 +4,6 @@
 	brightnessctl
 	playerctl
 	dust
+	euro-office-desktopeditors
  ];
 }
