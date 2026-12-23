@@ -16,14 +16,13 @@ in
       signByDefault = true;
     };
 
-    aliases = {
-      update-source = "!git switch source && git fetch upstream && git merge --ff-only upstream/main && git push origin source";
-    };
-
     settings = {
       user.name = "0xf4z";
       user.email = "0xf4z@protonmail.com";
 
+      aliases = {
+        update-source = "!git switch source && git fetch upstream && git merge --ff-only upstream/main && git push origin source";
+      };
       init.defaultBranch = "main";
       gpg.format = "ssh";
       gpg.ssh.allowedSignersFile = "${allowedSigners}";
