@@ -2,12 +2,13 @@
 
 {
   imports = [
-	./modules/librewolf.nix
+	./modules/firefox.nix
 	./modules/kitty.nix
 	./modules/git.nix
 	./modules/bash.nix
 	./modules/fastfetch.nix
 	./pkgs/utils.nix
+	./pkgs/wall.nix
 	./home-modules/niri.nix
 	./home-modules/waypaper.nix
 	./home-modules/gtk.nix

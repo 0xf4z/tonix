@@ -1,7 +1,7 @@
 { pkgs, ... }:
 
 {
-  programs.librewolf = {
+  programs.firefox = {
     enable = true;
 
     profiles.zenith = {

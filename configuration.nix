@@ -10,6 +10,7 @@
     ./modules/docker.nix
     ./pkgs/xdg.nix
     ./modules/wm/niri.nix
+    ./modules/nix-ld.nix
   ];
 
   boot.loader.systemd-boot.enable = true;
@@ -19,6 +20,9 @@
   networking.hostName = "tonix";
   networking.networkmanager.enable = true;
   networking.networkmanager.wifi.powersave = false;
+  
+  #temp
+  networking.firewall.interfaces.docker0.allowedTCPPorts = [ 4566 ];
 
   time.timeZone = "Asia/Kolkata";
   
