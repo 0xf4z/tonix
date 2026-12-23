@@ -20,7 +20,7 @@ in
       user.name = "0xf4z";
       user.email = "0xf4z@protonmail.com";
 
-      aliases = {
+      alias = {
         update-source = "!git switch source && git fetch upstream && git merge --ff-only upstream/main && git push origin source";
       };
       init.defaultBranch = "main";
